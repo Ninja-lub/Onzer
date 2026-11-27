@@ -1,0 +1,16 @@
+# Fichiers de configuration sensibles
+config.php
+
+# Fichiers d'environnement
+.env
+.env.*
+
+# Dépendances
+/vendor/
+
+# Fichiers temporaires
+*.log
+
+# Fichiers système
+.DS_Store
+Thumbs.db
